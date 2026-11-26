@@ -2,62 +2,55 @@ import random
 
 import modul_classer
 
-spelare = modul_classer.Spelare(1000, 200)
-
+spelare = modul_classer.Spelare(1000, 200, 10)
 
 körs = True
-
 
 while körs:
     val = input("Vad vill du göra? (1: egenskaper, 2: inventory, 3: välj dörr): ")
 
-
     if val == "1":
+
+        spelare.visa_egenskaper()
+
         pass
    
     elif val == "2":
+
+        print("I spelarens iventory ligger nu:", spelare.inventory)
+
         pass
 
     elif val == "3":
-        def aktivera(self):
-            print(f"järnspikar! Ett hinder ({self.typ}) drar {self.kostnad} hp")
+
+        print(f"järnspikar! Ett hinder  drar  hp")
 
         
-        # Skapa objekten (instanserna)
+        #Skapa objekten (instanserna)
+
+
         min_monster = modul_classer.Monster("Yeti", 100, 25)
         hinder = modul_classer.Hinder("Björnfälla", 15)
-
         annat_monster = modul_classer.Monster("Bigfoot", 90, 10)
 
 
-        # Anropa metoden och uppdatera monsters attribut 
-        hinder.aktivera()
-        min_monster.hp -= hinder.kostnad
+        #Anropa metoden och uppdatera monsters attribut 
+        hinder.aktivera() 
+
+        min_monster.hp -= kostnad
         print("hp kvar:", min_monster.hp)
 
         
         yxa = modul_classer.items("Yxa", 5, 0)
         svärd = modul_classer.items("Svärd", 10, 0)
-        spelare.inventory.append(yxa)
-       
-       
 
+        kista = modul_classer.Chest()
+        print(kista.content.name)
 
-# class Bil:
-#     def __init__(self, make, hp, year):
-#         self.make = make
-#         self.hp = hp
-#         self.year = year
+        spelare.inventory.append(kista.content)       
+        for item in spelare.inventory:
+            print(self.name)
 
-
-#     def print_info(self):
-#         print(f"Det här är en {self.make} med {self.hp} hästkrafter")
-
-
-# lambo = Bil("Lamborghini", 1000, 2024)
-
-
-kista = Chest()
-
-
-print(kista.content)
+    elif val == 4:
+        print("Tack för du har spelat")
+        break

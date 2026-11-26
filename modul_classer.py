@@ -7,6 +7,13 @@ class Spelare:
         self.LVL = LVL
         self.inventory = []
 
+    def visa_egenskaper(self):
+        print("=========================")
+        print(f"HP: {self.HP}")
+        print(f"STR: {self.STR}")
+        print(f"LVL: {self.LVL}")
+        print(f"========================")
+
 
 # En klass med flera attribut
 class Monster:
@@ -16,11 +23,14 @@ class Monster:
         self.dmg = dmg
 
 
-# En klass med både attrinut och metod
+# En klass med både attribut och metod
 class Hinder:
     def __init__(self, typ, kostnad):
         self.typ = typ
-        self.konstnad = kostnad
+        self.kostnad = kostnad
+
+    def aktivera(self):
+        pass
 
 
 class Chest: 
@@ -28,8 +38,11 @@ class Chest:
         self.content = random.choice(["yxa", "svärd", "hjälm",])
         
 
-class items: 
+class Items: 
     def __init__(self, namn, attack_damage, defens_power):
         self.name = namn
         self.attack_damage = attack_damage
         self.defens_power = defens_power
+
+
+
