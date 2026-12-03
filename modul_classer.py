@@ -24,13 +24,12 @@ class Monster:
 
 
 # En klass med både attribut och metod
-class Hinder:
+class hinder:
     def __init__(self, typ, kostnad):
         self.typ = typ
         self.kostnad = kostnad
 
-    def aktivera(self):
-        pass
+   
 
 
 class Chest: 
