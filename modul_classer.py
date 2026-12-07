@@ -14,6 +14,10 @@ class Spelare:
         print(f"LVL: {self.LVL}")
         print(f"========================")
 
+    def attackera(self, monster, chest):
+        monster.hp -= vapen.attack_damage
+        print(f"Du attackerar med {vapen.name}!")
+
 
 # En klass med flera attribut
 class Monster:
@@ -22,19 +26,24 @@ class Monster:
         self.hp = hp
         self.dmg = dmg
 
+    def attackera(self, spelare):
+        spelare.HP -=self.dmg
+        print(f"{self.namn} attackerar dig!")
+
 
 # En klass med både attribut och metod
-class hinder:
+class Hinder:
     def __init__(self, typ, kostnad):
         self.typ = typ
         self.kostnad = kostnad
+    
 
    
 
 
 class Chest: 
     def __init__(self):
-        self.content = random.choice(["yxa", "svärd", "hjälm",])
+        self.content = random.choice(["yxa", "svärd", "pistol",])
         
 
 class Items: 

@@ -25,33 +25,35 @@ while körs:
         händelse = random.choice(["hinder", "monster", "chest"])
 
         if händelse == "hinder":
-            print(f"järnspikar! Ett hinder  drar  hp")
             #mer kod som gör skada på spelaren
             hinder = modul_classer.Hinder("Björnfälla", 150)
+            print(f"järnspikar! Ett hinder drar {hinder.kostnad} hp")
            
             spelare.HP = spelare.HP - hinder.kostnad
         elif händelse == "monster":
             #kod om det är ett monster i rummet
             min_monster = modul_classer.Monster("Yeti", 100, 25)
             annat_monster = modul_classer.Monster("Bigfoot", 90, 10)
+            alla_monster = [min_monster, annat_monster]
+            random_monster = random.choice(alla_monster)
 
+            #Fajt mot random_monster
+            print(f"Du slåss mot {random_monster.namn}!")
 
-            #Anropa metoden och uppdatera monsters attribut 
-            hinder.aktivera() 
-
-            min_monster.hp = min_monster.hp - 1 # skada med händerna
+            random_monster.hp = random_monster.hp - 10 # skada med händerna
             print("hp kvar:", min_monster.hp)
         elif händelse == "chest":
             #kod om det är en kista
-            yxa = modul_classer.Items("Yxa", 5, 0)
-            svärd = modul_classer.Items("Svärd", 10, 0)
-
+            yxa = modul_classer.Items("Yxa", 50, 0)
+            svärd = modul_classer.Items("Svärd", 70, 0)
+            pistol = modul_classer.Items("pistol", 500, 0)
+            
             chest = modul_classer.Chest()
             print(chest.content)
 
             spelare.inventory.append(chest.content)       
             for item in spelare.inventory:
-                print(item.name)
+                print(item)
         
         #Skapa objekten (instanserna)
 
