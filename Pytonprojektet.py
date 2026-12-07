@@ -33,7 +33,7 @@ while körs:
         elif händelse == "monster":
             #kod om det är ett monster i rummet
             min_monster = modul_classer.Monster("Yeti", 100, 25)
-            annat_monster = modul_classer.Monster("Bigfoot", 90, 10)
+            annat_monster = modul_classer.Monster("Bigfoot", 90, 10) #det står hp kvar: 100. det ska stå biggfoots hp 90 och skada 10
             alla_monster = [min_monster, annat_monster]
             random_monster = random.choice(alla_monster)
 
@@ -47,7 +47,7 @@ while körs:
             yxa = modul_classer.Items("Yxa", 50, 0)
             svärd = modul_classer.Items("Svärd", 70, 0)
             pistol = modul_classer.Items("pistol", 500, 0)
-            
+
             chest = modul_classer.Chest()
             print(chest.content)
 
